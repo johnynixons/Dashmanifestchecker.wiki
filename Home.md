@@ -28,7 +28,7 @@
   <ol>
     <li>Navigate to the project directory and run the script:</li>
   </ol>
-  <pre><code>python dash_checkerv2.py</code></pre>
+  <pre><code>python dash_checker.py</code></pre>
   <p>The script will display a menu with the following options:</p>
   <ul>
     <li><strong>Check URL Chunk:</strong> Check if a specific URL is a valid chunk URL.</li>
