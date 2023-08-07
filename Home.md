@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>DASH MPD Checker</title>
+  
 </head>
 <body>
   <h1>DASH MPD Checker</h1>
